@@ -6,7 +6,7 @@ import { STILL_KASHMIR_PLAN, STILL_KASHMIR_SITE } from "../lib/stillKashmir";
  * link goes to the page on its site that the line came from. Nothing here is Wazwan Way's own claim, so
  * when the agency's site changes, update these lines from it rather than rewriting them.
  */
-export const STILL_KASHMIR_CHECKED = "5 November 2026";
+export const STILL_KASHMIR_CHECKED = "29 November 2026";
 
 const at = (path) => `${STILL_KASHMIR_SITE}${path}`;
 
@@ -57,3 +57,33 @@ export const STILL_KASHMIR_CONTACT = {
   office: "Natipora, Srinagar, Jammu & Kashmir",
   hours: "Daily 09:00 – 21:00",
 };
+
+// The accounts the agency's site links to from its header, footer and contact page.
+export const STILL_KASHMIR_ACCOUNTS = [
+  { name: "Instagram", href: "https://www.instagram.com/stillkashmir" },
+  { name: "Facebook", href: "https://www.facebook.com/profile.php?id=61594819290603" },
+  { name: "X", href: "https://x.com/stillkashmir" },
+];
+
+/**
+ * Still Kashmir as its own site's structured data identifies it (a TravelAgency with this @id, name,
+ * address and accounts), for pages here that are about the agency. Using its own @id tells search
+ * engines the page is about that same organisation and not another of the same name.
+ */
+export const STILL_KASHMIR_ENTITY = {
+  "@type": "TravelAgency",
+  "@id": `${STILL_KASHMIR_SITE}/#agency`,
+  name: "Still Kashmir",
+  url: `${STILL_KASHMIR_SITE}/`,
+  address: {
+    "@type": "PostalAddress",
+    addressLocality: "Srinagar",
+    addressRegion: "Jammu and Kashmir",
+    addressCountry: "IN",
+  },
+  sameAs: STILL_KASHMIR_ACCOUNTS.map((account) => account.href),
+};
+
+/** The Journal's guide to the agency (data/blogPosts.js), written from its site on the date above. */
+export const STILL_KASHMIR_GUIDE_SLUG = "still-kashmir-travel-agency";
+export const STILL_KASHMIR_GUIDE_HREF = `/blog/${STILL_KASHMIR_GUIDE_SLUG}`;

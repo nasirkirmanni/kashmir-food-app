@@ -28,7 +28,7 @@ import { DISH_SNIPPETS } from "../data/dishSnippets";
 import { ESSENTIALS, TRAMI_NOTES } from "../data/howToExperience";
 import { RESTAURANTS, MUGHAL_DARBAR, WAZPORA, OTHER_PLACES, WAZWAN_PRICES, RESEARCH_CHECKED, SOURCES } from "../data/srinagarRestaurants";
 import { DIRECTORY_FINDINGS, MUGHAL_DARBAR_FAQ, directoryFaq } from "../data/srinagarRestaurantsCopy";
-import { STILL_KASHMIR_TAGLINE, STILL_KASHMIR_PROMISE, STILL_KASHMIR_INCLUDES, STILL_KASHMIR_WAYS } from "../data/stillKashmir";
+import { STILL_KASHMIR_TAGLINE, STILL_KASHMIR_PROMISE, STILL_KASHMIR_INCLUDES, STILL_KASHMIR_WAYS, STILL_KASHMIR_GUIDE_SLUG } from "../data/stillKashmir";
 import { ADDED_DISH_INDEX } from "../data/addedDishIndex";
 import { addedDishes } from "./addedDishes";
 import { sanitizeDish } from "./dishContent";
@@ -184,6 +184,11 @@ function articleChunks({ id, type, title, url, summary, content, updated, minSou
   return chunks;
 }
 
+// A post written from one organisation's own website reports what that organisation says about
+// itself. Its links are its sources, but nothing outside has checked them, so it stays "site" text
+// however many it lists.
+const SELF_DESCRIBED = new Set([STILL_KASHMIR_GUIDE_SLUG]);
+
 function storyChunks() {
   const chunks = [];
   for (const post of blogPosts) {
@@ -196,6 +201,7 @@ function storyChunks() {
         summary: post.excerpt,
         content: post.content,
         updated: isoDate(post.updatedDate || post.date),
+        ...(SELF_DESCRIBED.has(post.slug) && { minSources: Infinity }),
       })
     );
   }
