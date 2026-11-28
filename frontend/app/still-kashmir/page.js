@@ -7,6 +7,7 @@ import {
   STILL_KASHMIR_CHECKED,
   STILL_KASHMIR_CONTACT,
   STILL_KASHMIR_DRIVES,
+  STILL_KASHMIR_GUIDE_HREF,
   STILL_KASHMIR_INCLUDES,
   STILL_KASHMIR_JOURNEYS_HREF,
   STILL_KASHMIR_PROMISE,
@@ -47,6 +48,12 @@ export const metadata = {
 };
 
 const PLANNING = [
+  {
+    href: STILL_KASHMIR_GUIDE_HREF,
+    title: "Still Kashmir, explained",
+    text: "Its ten journeys, the experiences, the stays and the cars, and how planning and booking work.",
+    action: "Read the guide",
+  },
   {
     href: "/itineraries",
     title: "Kashmir itineraries",

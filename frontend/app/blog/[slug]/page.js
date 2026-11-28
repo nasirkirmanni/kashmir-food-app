@@ -12,6 +12,7 @@ import StoryContents from "@/components/blog/StoryContents";
 import SeriesNav, { SeriesBadge } from "@/components/blog/SeriesNav";
 import { CORE_SEVEN_HUB, CORE_SEVEN_NAME, coreSevenStory } from "@/data/coreSevenSeries";
 import { CORE_SEVEN_FACTS } from "@/data/coreSevenFacts";
+import { STILL_KASHMIR_ENTITY, STILL_KASHMIR_GUIDE_SLUG } from "@/data/stillKashmir";
 import { isoDay } from "@/lib/contentDate";
 import { markdownSummary, toMetaDescription } from "@/lib/metaText";
 import { faqsFromMarkdown } from "@/lib/markdownFaq";
@@ -52,6 +53,23 @@ const SEARCH_TITLES = {
   "what-to-buy-in-kashmir-food-souvenirs": "What to Buy in Kashmir: Saffron, Walnuts & More",
   "kashmiri-sweets-desserts": "Kashmiri Sweets and Desserts: What to Try",
   "kashmiri-food-sources": "Kashmiri Food and Wazwan: Sources to Read",
+  [STILL_KASHMIR_GUIDE_SLUG]: "Still Kashmir: Journeys, Stays and How to Book",
+};
+
+// A post about one organisation names it in its structured data, the way a core-seven story names
+// its dish, and is shared with that organisation's picture. The post's text has to show everything
+// the entity states.
+const POST_SUBJECT = {
+  [STILL_KASHMIR_GUIDE_SLUG]: {
+    about: STILL_KASHMIR_ENTITY,
+    // The Visit Kashmir page's share image (app/still-kashmir/page.js).
+    photo: {
+      src: "/images/still-kashmir/og.jpg",
+      width: 1200,
+      height: 630,
+      alt: "A shikara and a fountain on Dal Lake in Srinagar, under a pink sky",
+    },
+  },
 };
 
 // Tables with three or more columns get a minimum width, so on phones they
@@ -107,7 +125,7 @@ export function generateMetadata({ params }) {
   // The post's own summary, or its opening paragraph — never a generic sentence.
   const description = toMetaDescription(post.excerpt || post.summary || markdownSummary(post.content) || `Read about ${post.title} on Wazwan Way.`);
   // A story with its own photograph shares that; every other post shares the site image.
-  const photo = CORE_SEVEN_FACTS[post.slug]?.photo;
+  const photo = CORE_SEVEN_FACTS[post.slug]?.photo || POST_SUBJECT[post.slug]?.photo;
   const image = photo
     ? { url: photo.src, width: photo.width, height: photo.height, alt: photo.alt }
     : { url: SITE_IMAGE, width: 1024, height: 1024, alt: post.title };
@@ -150,13 +168,15 @@ export default function BlogPostPage({ params }) {
 
   const story = coreSevenStory(post.slug);
   const facts = story ? CORE_SEVEN_FACTS[post.slug] : undefined;
+  const subject = POST_SUBJECT[post.slug];
+  const photo = facts?.photo || subject?.photo;
   const content = stripLeadingTitle(post.content, post.title);
   const { intro, rest } = splitIntro(content);
 
   const articleSchema = buildArticleSchema({
     title: post.title,
     description: post.excerpt || post.summary,
-    image: facts?.photo ? [facts.photo.src, SITE_IMAGE] : SITE_IMAGE,
+    image: photo ? [photo.src, SITE_IMAGE] : SITE_IMAGE,
     author: post.author,
     datePublished: post.date,
     dateModified: post.updatedDate || post.date,
@@ -165,6 +185,7 @@ export default function BlogPostPage({ params }) {
     readTime: post.readTime,
     wordCount: countWords(content),
     citation: sourcesFromMarkdown(content),
+    ...(subject?.about && { about: subject.about }),
     ...(facts && {
       about: facts.about,
       mentions: facts.mentions,

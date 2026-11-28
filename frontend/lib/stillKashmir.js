@@ -10,6 +10,6 @@
  */
 export const STILL_KASHMIR_HREF = "/still-kashmir";
 
-/** The agency's own site and its page for planning a journey (both checked on 4 November 2026). */
+/** The agency's own site and its page for planning a journey (both checked on 29 November 2026). */
 export const STILL_KASHMIR_SITE = "https://stillkashmir.com";
 export const STILL_KASHMIR_PLAN = "https://stillkashmir.com/plan-your-journey";

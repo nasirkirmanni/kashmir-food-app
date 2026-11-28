@@ -1255,6 +1255,256 @@ Early among the gravies: after the first dishes on the trami and after rista, be
 `,
   },
   {
+    slug: "still-kashmir-travel-agency",
+    title: "Still Kashmir: A Guide to Wazwan Way's Travel Agency for Private Journeys in Kashmir",
+    author: "Wazwan Way Team",
+    date: "November 29, 2026",
+    category: "Travel & Food Guides",
+    readTime: "14 min read",
+    excerpt: "Still Kashmir is Wazwan Way's own travel agency in Srinagar: its ten private journeys, a Wazwan with a waza, the stays, the cars and how to book.",
+    content: `
+Still Kashmir is a travel agency in Srinagar that plans private journeys through Kashmir. It is Wazwan Way's own agency. This site explains what Kashmir eats; Still Kashmir arranges the trip around it, from the car at the airport to the houseboat, the gondola and the Wazwan.
+
+Because we are writing about our own agency, read this page as an introduction and not as an independent review. Everything below is taken from [stillkashmir.com](https://stillkashmir.com/) as it stood on 29 November 2026. Each section links to the page it draws on, and the full list is at the end. Where the agency's site is silent, as it is on prices, so is this page.
+
+## Still Kashmir in brief
+
+| Fact | Detail |
+|---|---|
+| What it is | A travel agency for private journeys in Kashmir |
+| Office | Natipora, Srinagar, Jammu & Kashmir |
+| Website | [stillkashmir.com](https://stillkashmir.com/) |
+| Journeys | Ten published routes of four to six nights, each open to changes |
+| Experiences | 31 to book alone or add to a journey; four treks are marked "coming soon" |
+| Destinations | Guides to 19 places, from Srinagar to Gurez |
+| Stays | 14 named hotels, heritage houses and houseboats |
+| Also arranges | Private cars and airport transfers, weddings and corporate travel |
+| Prices | None published; a written quote follows an enquiry |
+| Phone and WhatsApp | [+91 70066 54379](https://wa.me/917006654379), daily from 09:00 to 21:00 |
+| E-mail | [hello@stillkashmir.com](mailto:hello@stillkashmir.com) |
+
+## What is Still Kashmir?
+
+Still Kashmir plans private journeys through the Kashmir valley and the valleys beyond it. Three things define the way it works, all set out on its home page. The trip is private to your group. You have your own car and chauffeur for the whole of it. And one concierge looks after the journey from arrival to departure. The agency's own summary is short: "No coach tours, no fixed departures. A private chauffeur, a dedicated concierge and a journey shaped entirely around you."
+
+Its office is in Natipora, Srinagar. All ten of its published journeys start and end in Srinagar, and all of them stay within Kashmir.
+
+## How Still Kashmir and Wazwan Way fit together
+
+Wazwan Way is a guide to Kashmiri food: the [Wazwan feast](/dishes), its dishes, the bakers, the restaurants. It does not sell trips. Still Kashmir is the agency we point readers to when the question becomes who can arrange the journey, and the [Visit Kashmir page](/still-kashmir) on this site is the doorway to it.
+
+The two meet at the table. Still Kashmir can put a Wazwan cooked by a waza into your itinerary. Wazwan Way can tell you what will be on the trami when it arrives.
+
+## Eight ways to start
+
+The agency sorts what it does into eight "ways to begin", listed on its [Ways to travel](https://stillkashmir.com/ways-to-travel) page:
+
+1. **[Curated journeys](https://stillkashmir.com/journeys/curated-journeys).** Its signature routes, which you can lengthen, shorten or take at a different level of hotel.
+2. **[Honeymoon and couples](https://stillkashmir.com/journeys/honeymoon-couples).** Slower days, stays chosen for quiet and a night on a heritage houseboat.
+3. **[Offbeat Kashmir](https://stillkashmir.com/journeys/offbeat-kashmir).** Gurez, Lolab, Keran and the other valleys most itineraries never reach, with entry formalities arranged where they are needed.
+4. **[Experiences and activities](https://stillkashmir.com/experiences).** Single outings, from a ski lesson to a Wazwan.
+5. **[Weddings](https://stillkashmir.com/journeys/weddings).** A wedding in Kashmir, planned and run by one team.
+6. **[Corporate travel](https://stillkashmir.com/journeys/corporate-travel).** Offsites, retreats and incentive trips.
+7. **Snow and ski in Gulmarg.** Lessons on the slopes and the gondola. The site says the season opens in late December.
+8. **[Plan my own journey](https://stillkashmir.com/plan-your-journey).** You say when you would like to come, and the agency suggests a route.
+
+## What every journey includes
+
+Four things come with every journey, according to the home page:
+
+- **A private car and chauffeur** for the whole trip, on your schedule.
+- **A private concierge:** one person from arrival to departure, reachable day and night.
+- **Handpicked stays:** hotels, heritage houses and lakeside suites, each inspected by its team.
+- **Every detail arranged:** transfers, permits and reservations handled before you land.
+
+The journey pages then list the same standard inclusions: accommodation on a twin-sharing basis, breakfast and dinner every day, all transfers and sightseeing by private vehicle, the driver's allowance, tolls and parking, and all applicable taxes. Not included are airfare, lunches, personal expenses, and entry fees and activity charges such as the gondola, ponies and shikara rides, unless a journey says otherwise.
+
+## The ten journeys
+
+Still Kashmir publishes ten routes, which it calls [journeys](https://stillkashmir.com/packages). All are private, and all are described as starting points.
+
+| Journey | Nights | Route | Best time, as the agency gives it |
+|---|---|---|---|
+| [Kashmir Essentials](https://stillkashmir.com/packages/kashmir-essentials) | 4 | Srinagar, Gulmarg, Pahalgam | April to October; year-round |
+| [Kashmir Complete](https://stillkashmir.com/packages/kashmir-complete) | 6 | Srinagar, Sonamarg, Gulmarg, Pahalgam | April to October |
+| [Gulmarg Snow & Ski](https://stillkashmir.com/packages/gulmarg-snow-ski) | 5 | Srinagar, Gulmarg | December to March |
+| [Kashmir for Two](https://stillkashmir.com/packages/kashmir-for-two) | 5 | Srinagar, Gulmarg, Pahalgam | April to October |
+| [Lidder Valley Walking](https://stillkashmir.com/packages/lidder-valley-walking) | 5 | Srinagar, Pahalgam, Aru | May to October |
+| [Gurez Valley Explorer](https://stillkashmir.com/packages/gurez-valley-explorer) | 5 | Srinagar, Gurez | May to October only |
+| [Tulip Season Kashmir](https://stillkashmir.com/packages/tulip-season-kashmir) | 4 | Srinagar, with day trips to Gulmarg and Pahalgam | Late March to April |
+| [Kashmir's Far North](https://stillkashmir.com/packages/kashmirs-far-north) | 6 | Srinagar, Lolab, Bangus, Keran | June to September |
+| [Springs of the South](https://stillkashmir.com/packages/springs-of-the-south) | 5 | Srinagar, Achabal and Kokernag, Daksum, Aharbal | May to October |
+| [Autumn in Kashmir](https://stillkashmir.com/packages/autumn-in-kashmir) | 5 | Srinagar, Pahalgam, Gulmarg | Late October to November |
+
+Three things about this list are worth knowing before you choose.
+
+**Every route can change.** The agency's FAQ calls its packages "starting points": nights can be added, stays swapped, the pace slowed or two journeys combined. Its curated routes come at three stay levels, Comfort, Premium and Luxury, with the same route and different hotels.
+
+**It has a favourite.** Kashmir Complete, six nights across Srinagar, Sonamarg, Gulmarg and Pahalgam, is the one it says it recommends "to anyone making the journey once".
+
+**Three journeys carry conditions.** Gurez Valley Explorer runs only from May to October, uses guesthouses and homestays in place of hotels and, its page says, runs on fixed departures. Kashmir's Far North, through Lolab, Bangus and Keran, is for Indian nationals only and includes a night in camp. Tulip Season Kashmir is dated each year once the tulip garden announces its opening.
+
+Some journeys add inclusions of their own. Kashmir for Two adds a night on a deluxe houseboat and flowers in the room on arrival. Lidder Valley Walking adds a private walking guide. Autumn in Kashmir adds a morning in the Pampore saffron fields with a grower, an orchard visit and a Wazwan dinner. Gulmarg Snow & Ski leaves ski hire, lift passes and instruction out of the price.
+
+## Where the food comes in
+
+This is the part of Still Kashmir nearest to this site. Three of its [experiences](https://stillkashmir.com/experiences) are built around eating, each in Srinagar and each offered all year:
+
+- **A wazwan with a waza** (three hours). The feast cooked by a traditional waza: you watch the preparation, learn the order of the courses and share the meal.
+- **Cook with a Kashmiri family** (three hours). An afternoon in a family kitchen learning everyday dishes, haakh, nadru and [dum aloo](/dishes/dum-oluv) among them, then eating together.
+- **Bakeries and kahwa of the old city** (two hours). An early walk through the neighbourhood bakeries for [girda](/dishes/girda), [lavasa](/dishes/lavas) and [kulcha](/dishes/kashmiri-kulcha) straight from the oven, with [kahwa](/dishes/kashmiri-kahwa) to finish.
+
+Wazwan turns up elsewhere too. The Autumn in Kashmir journey ends with a farewell Wazwan in Srinagar. Weddings can be catered with Kashmiri Wazwan or multi-cuisine food, and corporate groups can book a Wazwan dinner. The agency's journal has its own short [guide to Kashmiri food](https://stillkashmir.com/journal/kashmiri-food-guide), and its list of stays includes Hotel Ahdoo's on Residency Road, whose restaurant, [Ahdoos](/restaurants/ahdoos), has a profile in our Srinagar directory.
+
+If a Wazwan is the reason for your trip, it helps to know the meal before you sit down to it. [Traditional Wazwan](/dishes) sets out the dishes in the order they are served. [How Wazwan is served](/kashmiri-food/wazwan/guide/how-wazwan-is-served) covers the trami and its manners. [What does waza mean?](/kashmiri-food/wazwan/guide/waza-meaning) explains who is cooking, and [How to experience Wazwan](/how-to-experience) is the first-timer's version. For eating on your own in the city, start with the [Srinagar restaurant directory](/restaurants) and [What to eat in Kashmir](/blog/what-to-eat-in-kashmir).
+
+## Experiences you can add
+
+The agency lists 31 experiences that can be booked on their own or added to any journey, each with a place, a length and a season. They fall into seven groups:
+
+- **Adventure (5):** the Gulmarg Gondola, learning to ski in Gulmarg, trout fishing, rafting on the Lidder and tandem paragliding at Astanmarg.
+- **Lakes (6):** dawn at the floating market, a sunset shikara on Nigeen, a night on a heritage houseboat, kayaking on Nigeen at first light, an afternoon on Manasbal Lake and a stop at Wular Lake on the road to Gurez.
+- **Heritage (3):** an old city walk, the Mughal gardens with a guide and a photography walk.
+- **Food (3):** the three described above.
+- **Craft (4):** a pashmina workshop, papier-mâché with a master, walnut-wood carving and carpet knotting.
+- **Seasonal (5):** tulip season, almond blossom at Badamwari, the apple harvest, the saffron harvest at Pampore and the chinars in autumn.
+- **Walks and hikes (5):** Alpather Lake from the gondola, the Khilanmarg meadow, Aru to Lidderwat, the foot of the Thajiwas Glacier and Nilnag Lake from Yusmarg.
+
+An eighth group, treks, lists four longer routes as "coming soon", with a form to register interest: Kashmir Great Lakes, Tarsar Marsar, Gangbal and Nundkol, and the Kolahoi Glacier.
+
+## The places it covers
+
+The [destination guides](https://stillkashmir.com/destinations) cover 19 places: Srinagar, Gulmarg, Pahalgam, Sonamarg, Aru Valley, Tangmarg, Yusmarg, Doodhpathri, Gurez Valley, Tulail Valley, Lolab and Drangyari, Bangus Valley, Keran and Machil, Teetwal and Karnah, Daksum and Sinthan Top, Kokernag with Achabal and Verinag, Aharbal, Naranag and Gangbal, and Manasbal and Wular.
+
+Each guide gives the altitude, the distance from Srinagar, the months the place is open and whether foreign nationals may visit. Thirteen places are marked "allowed". Bangus and Lolab are marked "check before booking". Gurez, Tulail, Keran and Machil, and Teetwal and Karnah are marked "restricted", needing special permission.
+
+The agency gives drive times from Srinagar of 1.5 hours to Yusmarg and to Doodhpathri, 2 hours to Gulmarg, 2.5 hours to Sonamarg and to Pahalgam, and 5 to 6 hours to Gurez. Srinagar itself is 30 minutes from the airport. Wazwan Way has its own pages on [destinations](/destinations) and [scenic drives](/scenic-drives) if you want a second account of the same roads.
+
+## Where you stay
+
+The site names 14 stays and says that any of them can be swapped:
+
+- **Srinagar:** The LaLiT Grand Palace, Taj Dal View, Qayaam Gah, Butt's Clermont Houseboats, Sukoon Houseboat and Hotel Ahdoo's.
+- **Gulmarg:** The Khyber Himalayan Resort & Spa, Nedous Hotel, Hotel Highlands Park and Hotel Hilltop.
+- **Pahalgam:** Welcomhotel Pine N Peak, Pahalgam Hotel and Hotel Heevan.
+- **Sonamarg:** Radisson Hotel Sonamarg.
+
+In the offbeat valleys the choice is village homestays and guesthouses, or the best hotel available, and Bangus means a night in camp. The agency says it has stayed in every property it recommends. Of houseboats, its FAQ says the ones it uses are family-run, with private bathrooms, hot water and heating in winter.
+
+## Cars, transfers and the road
+
+Every journey has its own car and chauffeur, matched to the group and the roads. The [fleet](https://stillkashmir.com/ways-to-travel) runs from a sedan for up to three people, through a Toyota Innova or Innova Crysta for up to six and a Tempo Traveller for 9 to 12, to coaches for 20 or more.
+
+Cars can also be booked without a journey. The [private cars](https://stillkashmir.com/private-cars) page lists Srinagar airport pick-ups and drops, day trips to Gulmarg, Pahalgam and Sonamarg, a car and chauffeur by the day (eight hours and 80 km) and, from May to October, mountain drivers with route permits for Gurez and Keran. All are priced on request. The agency says the price it quotes is the price you pay, with fuel, tolls, parking and the chauffeur's allowance included.
+
+Three notes from the same pages are useful whoever you travel with:
+
+- From Pahalgam, sightseeing to Aru, Betaab Valley and Chandanwari is done in Pahalgam's local taxis, not the car you arrive in. Still Kashmir's journeys arrange and include them.
+- In winter the road from Tangmarg up to Gulmarg needs snow chains, and when it closes to ordinary cars a local 4x4 shuttle covers the last 13 km.
+- Gurez, Tulail, Keran, Machil, Teetwal and Karnah involve checkposts and registration, which the agency handles.
+
+## Weddings and corporate travel
+
+For [weddings](https://stillkashmir.com/journeys/weddings), the settings on offer are palace or heritage hotel lawns, a lakeside or houseboat evening, gardens (subject to permission), a snow wedding in Gulmarg or a small family ceremony. One team handles the venue and hotels, room blocks and guest transport, food, décor, photography and the day itself.
+
+[Corporate travel](https://stillkashmir.com/journeys/corporate-travel) covers offsites, leadership retreats, incentive trips and conferences: meeting rooms and audio-visual, team activities such as snow days, the gondola and shikara evenings, group dining, coaches and cars, rooming lists, company invoicing and a coordinator on the ground throughout.
+
+## How to plan and book
+
+Booking starts with an enquiry, not a checkout. The [Plan your journey](https://stillkashmir.com/plan-your-journey) page sets out three steps:
+
+1. **Share a few details.** The form asks for your name, a WhatsApp number and the month you would like to travel. An e-mail address, the size of your group and a note are optional.
+2. **The agency messages you on WhatsApp.** The site says within 24 hours.
+3. **You shape the plan together,** and it sends a tailored plan with a written quote.
+
+The agency's [FAQ](https://stillkashmir.com/faq) adds the practical points:
+
+- **How far ahead.** Four to eight weeks is comfortable for most of the year. For tulip season, Christmas and New Year, and Gulmarg in January and February, it advises three months.
+- **Paying.** A journey is confirmed with an advance and the balance is due before arrival. Bank transfer and UPI are accepted.
+- **Cancelling.** The terms depend on how close to travel you cancel and on the stays involved. They are set out in writing with every quotation, before you pay anything.
+- **Flights.** Not included, though the agency will suggest connections to Srinagar and plan around them.
+- **Children and older travellers.** It plans family trips with short drives and flexible days, and can arrange ground-floor rooms and pony support.
+
+The site publishes no prices. Each journey is quoted individually after you enquire.
+
+## When to go
+
+The FAQ's short answer is that it depends on what you want to see: tulips and blossom in April, green meadows from May to August, red chinars from late October, and snow from December to March. Gulmarg usually has reliable snow from late December to early March. The roads to Gulmarg and Pahalgam stay open through winter. Gurez and the road beyond Sonamarg close with the snow, usually from December to May.
+
+At the end of November 2026 the site marks eight of its ten journeys "Summer 2027, booking now" and says Gulmarg's ski season opens in late December. Its journal has a [month-by-month guide](https://stillkashmir.com/journal/best-time-to-visit-kashmir). If you come in the cold months, our own guide to [Kashmiri winter food](/blog/kashmiri-winter-food) explains what to eat at dawn.
+
+## How to contact Still Kashmir
+
+- **WhatsApp or phone:** [+91 70066 54379](https://wa.me/917006654379), daily from 09:00 to 21:00
+- **E-mail:** [hello@stillkashmir.com](mailto:hello@stillkashmir.com)
+- **Office:** Natipora, Srinagar, Jammu & Kashmir
+- **Online:** the form on its [contact page](https://stillkashmir.com/contact), and its accounts on [Instagram](https://www.instagram.com/stillkashmir), [Facebook](https://www.facebook.com/profile.php?id=61594819290603) and [X](https://x.com/stillkashmir)
+
+## Frequently asked questions
+
+### What is Still Kashmir?
+
+Still Kashmir is a travel agency based in Natipora, Srinagar, that plans private journeys through Kashmir. Each journey has its own car and chauffeur, one concierge from arrival to departure and stays chosen by the agency. Its website is stillkashmir.com.
+
+### Is Still Kashmir connected to Wazwan Way?
+
+Yes. Still Kashmir is Wazwan Way's own travel agency. Wazwan Way is a guide to Kashmiri food and does not sell trips; readers who want a journey arranged are pointed to Still Kashmir.
+
+### Where is Still Kashmir based?
+
+Its office is in Natipora, Srinagar, Jammu & Kashmir. All ten of its published journeys start and end in Srinagar.
+
+### What does a Still Kashmir journey include?
+
+A private car and chauffeur, a dedicated concierge, the stays, and transfers, permits and reservations arranged in advance. Its journey pages list twin-sharing accommodation, daily breakfast and dinner, private transfers and sightseeing, the driver's allowance, tolls, parking and taxes. Flights, lunches and activity charges such as the gondola are not included.
+
+### How much does a Still Kashmir journey cost?
+
+The agency's website publishes no prices. It sends a tailored plan and a written quote after an enquiry, and says it replies within 24 hours.
+
+### How do I book with Still Kashmir?
+
+Send an enquiry through the Plan your journey form on stillkashmir.com, or message the agency on WhatsApp at +91 70066 54379. It replies on WhatsApp, shapes a plan with you and sends a written quote. A journey is confirmed with an advance, with the balance due before arrival.
+
+### Which journeys does Still Kashmir offer?
+
+Ten: Kashmir Essentials, Kashmir Complete, Gulmarg Snow & Ski, Kashmir for Two, Lidder Valley Walking, Gurez Valley Explorer, Tulip Season Kashmir, Kashmir's Far North, Springs of the South and Autumn in Kashmir. They run from four to six nights, and each can be changed.
+
+### Can Still Kashmir arrange a Wazwan?
+
+Yes. Its experiences include a Wazwan cooked by a traditional waza in Srinagar, lasting three hours and offered all year, where guests watch the preparation and share the meal. Its Autumn in Kashmir journey ends with a Wazwan dinner, and its weddings and corporate dinners can be catered with Wazwan.
+
+### Does Still Kashmir go to Gurez and other offbeat valleys?
+
+Yes. Gurez Valley Explorer runs from May to October. Kashmir's Far North covers Lolab, Bangus and Keran from June to September and is for Indian nationals only. The agency arranges the permits and registration these valleys need.
+
+### Does Still Kashmir book flights?
+
+No. Flights are not included, but the agency says it will suggest connections to Srinagar and adjust the journey around them.
+
+### How do I contact Still Kashmir?
+
+By WhatsApp or phone on +91 70066 54379, daily from 09:00 to 21:00, or through the form at stillkashmir.com/contact.
+
+## Sources
+
+Every statement about Still Kashmir on this page comes from the agency's own website, checked on 29 November 2026:
+
+- [Still Kashmir, home page](https://stillkashmir.com/): what the agency is, its eight ways to begin, what every journey includes, drive times and contact details
+- [Ways to travel](https://stillkashmir.com/ways-to-travel): the eight ways, the fleet and the notes on the road
+- [Journeys](https://stillkashmir.com/packages): the ten routes with their nights, places and seasons. The detail on each comes from its own page, linked in the table above
+- [Curated Journeys](https://stillkashmir.com/journeys/curated-journeys), [Honeymoon & Couples](https://stillkashmir.com/journeys/honeymoon-couples), [Offbeat Kashmir](https://stillkashmir.com/journeys/offbeat-kashmir), [Weddings](https://stillkashmir.com/journeys/weddings) and [Corporate Travel](https://stillkashmir.com/journeys/corporate-travel): what can be tailored and what is always included
+- [Experiences](https://stillkashmir.com/experiences): the 31 experiences and the four treks marked coming soon
+- [Destinations](https://stillkashmir.com/destinations): the 19 places, and the stays named for [Srinagar](https://stillkashmir.com/destinations/srinagar), [Gulmarg](https://stillkashmir.com/destinations/gulmarg), [Pahalgam](https://stillkashmir.com/destinations/pahalgam) and [Sonamarg](https://stillkashmir.com/destinations/sonamarg)
+- [Private cars](https://stillkashmir.com/private-cars): transfers, day trips and winter roads
+- [Plan your journey](https://stillkashmir.com/plan-your-journey): the three steps and the enquiry form
+- [Questions](https://stillkashmir.com/faq): booking ahead, payment, cancellation, flights, seasons and houseboats
+- [Contact](https://stillkashmir.com/contact): phone, e-mail, office and hours
+- [Kashmiri food: what to eat and where](https://stillkashmir.com/journal/kashmiri-food-guide) and [Best time to visit Kashmir](https://stillkashmir.com/journal/best-time-to-visit-kashmir), from its journal
+
+Still Kashmir is Wazwan Way's own agency. If something here no longer matches its site, please [tell us](/contact).`,
+  },
+  {
     slug: "what-to-eat-in-kashmir",
     title: "What to Eat in Kashmir: A First-Timer's Guide to the Valley's Food",
     author: "Wazwan Way Team",
