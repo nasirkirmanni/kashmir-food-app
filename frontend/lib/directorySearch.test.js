@@ -57,7 +57,9 @@ describe("the directory's streets", () => {
     }
     const residency = streets().find((street) => street.id === "residency-road");
     expect(residency.intro).toMatch(/^Six places/);
-    expect(residency.places.length).toBe(6);
+    // Six of its own, and one place from elsewhere that Wazwan Way features third (marked on its row).
+    expect(residency.places.length).toBe(7);
+    expect(residency.places.filter((place) => place.featured).map((place) => place.slug)).toEqual(["wazwan-e-karvan"]);
     expect(residency.intro).toContain("[[kl25]]");
     const elsewhere = streets().find((street) => street.id === "elsewhere");
     expect(elsewhere.intro).toContain(`${elsewhere.places.filter((place) => place.type === "hotels").length === 4 ? "Four" : "__"} of them are hotel restaurants`);

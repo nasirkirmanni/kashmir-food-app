@@ -160,7 +160,7 @@ export function isCurrent(place) {
 
 /** How the directory counts its evidence: by each place's strongest kind. */
 export function evidenceCounts() {
-  const counts = { strong: 0, google: 0, app: 0, unconfirmed: 0 };
+  const counts = { strong: 0, owner: 0, google: 0, app: 0, unconfirmed: 0 };
   for (const place of RESTAURANTS) {
     const first = place.evidence[0];
     if (first === "own" || first === "press") counts.strong += 1;
@@ -273,11 +273,24 @@ const STREET_INTROS = {
   },
 };
 
-/** The chapters in order, each with its places and its opening lines. */
+/**
+ * A place Wazwan Way has chosen to show near the top of the street-by-street list (`featured` in
+ * data/srinagarRestaurants.js). It is listed in the first chapter, in the research file's order, and
+ * marked Featured there; its card, its profile and its neighbours keep its own area.
+ */
+export const isFeatured = (place) => Boolean(place.featured);
+
+/** The chapter a place is listed under on the directory: its own, or the first if it is featured. */
+export function listedStreetOf(place) {
+  return isFeatured(place) ? STREETS[0] : streetOf(place);
+}
+
+/** The chapters in order, each with its places and its opening lines (which count only its own places). */
 export function streets() {
   return STREETS.map((street) => {
-    const places = RESTAURANTS.filter((place) => streetOf(place).id === street.id);
-    return { id: street.id, name: street.name, places, intro: STREET_INTROS[street.id](places) };
+    const places = RESTAURANTS.filter((place) => listedStreetOf(place).id === street.id);
+    const own = places.filter((place) => streetOf(place).id === street.id);
+    return { id: street.id, name: street.name, places, intro: STREET_INTROS[street.id](own) };
   });
 }
 
@@ -385,7 +398,8 @@ export function directoryCards() {
     notFound: notFound(place),
     google: place.google ? { rating: place.google.rating, reviews: place.google.reviews, perPerson: place.google.perPerson || null } : null,
     status: STATUS_LABELS[place.status] || null,
-    street: streetOf(place).id,
+    street: listedStreetOf(place).id,
+    featured: isFeatured(place),
     summary: place.summary,
     photo: cardPhoto(place.slug),
     search: fold(SEARCH_EXTRA(place).join(" ")),

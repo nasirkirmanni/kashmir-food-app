@@ -45,8 +45,8 @@ const textsOf = (place) =>
   [place.wazwan, place.addressCite, place.phoneCite, place.phoneNote, place.hours, place.hoursCite, ...place.facts.map((f) => f.text)].filter(Boolean);
 
 describe("the research, all of it", () => {
-  it("has a profile for each of the 29 places, under a unique address", () => {
-    expect(RESTAURANTS).toHaveLength(29);
+  it("has a profile for each of the 30 places, under a unique address", () => {
+    expect(RESTAURANTS).toHaveLength(30);
     expect(new Set(RESTAURANT_SLUGS).size).toBe(RESTAURANTS.length);
     for (const slug of RESTAURANT_SLUGS) expect(slug).toMatch(/^[a-z0-9]+(-[a-z0-9]+)*$/);
     // Addresses that already mean something else under /restaurants stay theirs.
@@ -59,9 +59,11 @@ describe("the research, all of it", () => {
     expect(db).toContain(MUGHAL_DARBAR_SLUG);
   });
 
-  it("lists every place without a profile: 11 closed or unconfirmed and 17 Google listings", () => {
+  it("lists every place without a profile: 11 closed or unconfirmed and 16 Google listings", () => {
     expect(OTHER_PLACES).toHaveLength(11);
-    expect(GOOGLE_LISTINGS).toHaveLength(17);
+    expect(GOOGLE_LISTINGS).toHaveLength(16);
+    // Wazwan e Karvan was one of these until it sent its details and got a profile.
+    expect(GOOGLE_LISTINGS.map((p) => p.name)).not.toContain("Wazwan e Karvan");
     expect(OTHER_PLACES.map((p) => p.name)).toContain("Bismillah Restaurant");
   });
 
@@ -216,7 +218,9 @@ describe("structured data", () => {
 
 describe("the directory", () => {
   it("counts its evidence the same way the research did", () => {
-    expect(evidenceCounts()).toEqual({ strong: 14, google: 11, app: 3, unconfirmed: 1 });
+    expect(evidenceCounts()).toEqual({ strong: 14, owner: 1, google: 11, app: 3, unconfirmed: 1 });
+    const counts = evidenceCounts();
+    expect(Object.values(counts).reduce((a, b) => a + b, 0)).toBe(RESTAURANTS.length);
   });
 
   it("sends a card for every profile, and every card can be found by its area", () => {

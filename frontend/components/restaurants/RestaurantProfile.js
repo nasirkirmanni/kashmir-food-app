@@ -13,6 +13,7 @@ import { dishName, restaurantSchema } from "@/lib/restaurantSchema";
 import {
   CHECKED_LABEL,
   DIRECTORY_PATH,
+  longDate,
   FACT_SECTIONS,
   STATUS_LABELS,
   citedSources,
@@ -220,8 +221,8 @@ export default function RestaurantProfile({ place }) {
                 </dd>
               </div>
               <div>
-                <dt>Checked</dt>
-                <dd>{CHECKED_LABEL}</dd>
+                <dt>{place.checked ? "Sent" : "Checked"}</dt>
+                <dd>{place.checked ? longDate(place.checked) : CHECKED_LABEL}</dd>
               </div>
             </dl>
           </aside>
@@ -407,7 +408,10 @@ export default function RestaurantProfile({ place }) {
                 Sources
               </h2>
               <p className={styles.text}>
-                Everything on this page, as read on {CHECKED_LABEL}. Nobody from Wazwan Way phoned or visited {place.name}; if something has
+                {place.checked
+                  ? `Everything on this page as ${place.name} sent it on ${longDate(place.checked)}, and its Google figures as seen on ${CHECKED_LABEL}.`
+                  : `Everything on this page, as read on ${CHECKED_LABEL}.`}{" "}
+                Nobody from Wazwan Way phoned or visited {place.name}; if something has
                 changed, <Link href="/contact" prefetch={false}>tell us</Link>.
               </p>
             </div>

@@ -96,8 +96,14 @@ describe("the photographs on the restaurant pages", () => {
       }
       expect(photo.shows).toBe("place");
       expect(schema.image.url, place.slug).toBe(`https://wazwanway.com${photo.src}`);
-      expect(schema.image.license, place.slug).toBe(photo.credit.licence.url);
-      expect(schema.image.acquireLicensePage, place.slug).toBe(photo.credit.sourceUrl);
+      if (photo.credit.licence) {
+        expect(schema.image.license, place.slug).toBe(photo.credit.licence.url);
+        expect(schema.image.acquireLicensePage, place.slug).toBe(photo.credit.sourceUrl);
+      } else {
+        // Sent with permission: no licence is claimed, and the credit names the restaurant.
+        expect(schema.image.license, place.slug).toBeUndefined();
+        expect(schema.image.creditText, place.slug).toBe(photo.credit.author);
+      }
     }
     const withPhoto = directoryCards().filter((card) => card.photo).map((card) => card.slug);
     expect(withPhoto.sort()).toEqual(RESTAURANTS.filter((place) => placePhotoFor(place.slug)).map((place) => place.slug).sort());

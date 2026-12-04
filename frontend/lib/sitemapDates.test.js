@@ -54,7 +54,8 @@ describe("page dates", () => {
       const expected = latestContentDate(recipeRevisionFor(slug)?.revised, restaurantsForDish(slug).length ? DIRECTORY_UPDATED : "2026-10-12");
       expect(dishLastModified({ slug, updatedAt: july }), slug).toBe(expected);
     }
-    expect(dishLastModified({ slug: "rogan-josh", updatedAt: july })).toBe(recipeRevisionFor("rogan-josh").revised);
+    // Rogan josh's page gained a restaurant when the directory changed after its recipe was revised.
+    expect(dishLastModified({ slug: "rogan-josh", updatedAt: july })).toBe(latestContentDate(recipeRevisionFor("rogan-josh").revised, DIRECTORY_UPDATED));
     expect(dishLastModified({ slug: "kashmiri-kulcha", updatedAt: july })).toBe(DISH_PAGES_REVISED);
     // A later edit to the record itself wins.
     expect(dishLastModified({ slug: "kashmiri-kulcha", updatedAt: "2026-11-02T08:00:00.000Z" })).toBe("2026-11-02");

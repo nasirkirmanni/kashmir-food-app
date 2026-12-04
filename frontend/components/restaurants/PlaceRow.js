@@ -25,9 +25,14 @@ export default function PlaceRow({ card, evidence, heading: Heading = "h3" }) {
         <p className={styles.rowArea}>
           {card.area} · {card.kind}
         </p>
-        {card.status ? (
+        {card.featured || card.status ? (
           <div className={styles.rowFlags}>
-            <span className={styles.status}>{card.status}</span>
+            {card.featured ? (
+              <span className={styles.featured} title="Placed here by Wazwan Way">
+                Featured
+              </span>
+            ) : null}
+            {card.status ? <span className={styles.status}>{card.status}</span> : null}
           </div>
         ) : null}
         <p className={styles.rowSummary}>{card.summary}</p>

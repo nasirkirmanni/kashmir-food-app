@@ -283,6 +283,7 @@
 }
 
 .ev-own,
+.ev-owner,
 .ev-press {
   border-color: var(--r-gold-line);
   color: var(--r-ink);
@@ -291,6 +292,18 @@
 .ev-unconfirmed {
   border-color: rgba(227, 154, 123, 0.5);
   color: var(--r-flag);
+}
+
+/* A place Wazwan Way has placed in the list (data/srinagarRestaurants.js, featured). */
+.featured {
+  display: inline-block;
+  padding: 3px 8px 2px;
+  border: 1px solid var(--r-gold-line);
+  border-radius: 2px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--r-gold-bright);
 }
 
 .status {
