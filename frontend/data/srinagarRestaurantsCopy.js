@@ -32,11 +32,11 @@ export const DIRECTORY_FINDINGS = [
 ];
 
 /** The directory's questions; the counts come from the data so the answer can't drift from the list. */
-export function directoryFaq({ places, strong, google, app, unconfirmed }) {
+export function directoryFaq({ places, strong, owner = 0, google, app, unconfirmed }) {
   return [
     {
       question: "Which restaurants in Srinagar serve Wazwan?",
-      answer: `This directory lists ${places} places with evidence that they serve Wazwan: ${strong} on the restaurant's own menu or in the press, ${google} on Google's menus and reviews, ${app} on a delivery-app listing and ${unconfirmed} on a couple of reviews only. They include [Ahdoos](/restaurants/ahdoos), [Kareema](/restaurants/kareema) and the [two Mughal Darbars](/restaurants/mughal-darbar) on Residency Road, [JJ Foods](/restaurants/jj-foods) and [Lazeez Wazwan](/restaurants/lazeez-wazwan) in Wazpora, [Salam e Wazwan](/restaurants/salam-e-wazwan) in Shalimar and [Firdaus](/restaurants/firdaus) at the Radisson Collection.`,
+      answer: `This directory lists ${places} places with evidence that they serve Wazwan: ${strong} on the restaurant's own menu or in the press, ${owner ? `${owner} on details the restaurant sent us itself, ` : ""}${google} on Google's menus and reviews, ${app} on a delivery-app listing and ${unconfirmed} on a couple of reviews only. They include [Ahdoos](/restaurants/ahdoos), [Kareema](/restaurants/kareema) and the [two Mughal Darbars](/restaurants/mughal-darbar) on Residency Road, [JJ Foods](/restaurants/jj-foods) and [Lazeez Wazwan](/restaurants/lazeez-wazwan) in Wazpora, [Salam e Wazwan](/restaurants/salam-e-wazwan) in Shalimar and [Firdaus](/restaurants/firdaus) at the Radisson Collection.`,
     },
     {
       question: "Where can you get a full Wazwan trami for four in Srinagar?",

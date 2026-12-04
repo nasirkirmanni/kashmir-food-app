@@ -15,7 +15,7 @@
  */
 
 export const RESEARCH_CHECKED = "2026-11-10";
-export const DIRECTORY_UPDATED = "2026-11-10";
+export const DIRECTORY_UPDATED = "2026-12-04";
 
 export const SOURCES = {
   aj26: {
@@ -266,6 +266,10 @@ export const SOURCES = {
     label: "Wanderlog",
     url: "https://wanderlog.com/place/details/36962/mughal-darbar",
   },
+  wek_owner: {
+    label: "Wazwan e Karvan's listing e-mail, 3 Dec 2026",
+    url: "https://wazwanway.com/list-restaurant",
+  },
   wl_salam: {
     label: "Wanderlog",
     url: "https://wanderlog.com/place/details/9979022/salam-e-wazwan",
@@ -340,6 +344,10 @@ export const EVIDENCE = {
   press: {
     label: "Press",
     description: "A dated article or guidebook says it serves Wazwan.",
+  },
+  owner: {
+    label: "Sent by the restaurant",
+    description: "The restaurant sent its own details to Wazwan Way, which has not checked them.",
   },
   google: {
     label: "Google",
@@ -589,6 +597,85 @@ export const RESTAURANTS = [
     dbId: null,
     title: "Mughal Darbar Upstairs, Srinagar: Wazwan Prices",
     description: "Mughal Darbar upstairs on Residency Road, Srinagar: Wazwan trami for four ₹6,200, plate ₹1,300, 10 kg majma ₹10,000 (own site, 10 Nov 2026).",
+  },
+  {
+    slug: "wazwan-e-karvan",
+    name: "Wazwan e Karvan",
+    otherNames: ["Wazwan e Karwaan"],
+    type: "wazwan",
+    status: "listed",
+    // Placed third in the street-by-street list by Wazwan Way and marked Featured there
+    // (lib/srinagarRestaurants.js, listedStreetOf). Everywhere else it keeps its own area.
+    featured: true,
+    evidence: ["owner"],
+    // The day its details arrived; the rest of the research was read on RESEARCH_CHECKED.
+    checked: "2026-12-03",
+    area: "Old Chanapora",
+    neighbourhoods: ["Chanapora"],
+    address: "Old Chanapora, opposite Florence Hospital, Srinagar",
+    addressCite: "[[wek_owner]]",
+    postalAddress: {
+      streetAddress: "Old Chanapora, opposite Florence Hospital",
+    },
+    lede: "Wazwan e Karvan is a Wazwan restaurant in Old Chanapora, Srinagar, opposite Florence Hospital.",
+    summary: "The first restaurant of a family Wazwan business that, by its own account, has cooked for weddings and occasions for three generations. It sent us its details and photographs in December 2026.",
+    wazwan: "Yes, by its own account. It names rogan josh, rista, gushtaba, tabak maaz, aab gosht, daniwal korma, marchwangan korma, seekh kebab, methi maaz, yakhni and waza kokur [[wek_owner]].",
+    offers: {
+      majma: "Weddings, parties and occasions",
+    },
+    dishesNamed: "Rogan josh, rista, gushtaba, tabak maaz, aab gosht, daniwal korma, marchwangan korma, seekh kebab, methi maaz, yakhni, waza kokur",
+    dishes: ["rogan-josh", "rista", "gushtaba", "tabak-maaz", "aab-gosht", "daniwal-korma", "marchwangan-korma", "seekh-kebab", "methi-maaz", "yakhni", "waza-kokur"],
+    price: "₹250 to ₹12,000, as the restaurant gives it (Dec 2026)",
+    phone: "+91 60064 80880",
+    phoneCite: "[[wek_owner]]",
+    telephone: "+91 60064 80880",
+    hours: "12 noon to 11 pm; the days were not given",
+    hoursCite: "[[wek_owner]]",
+    openingHours: [],
+    google: {
+      rating: 4.7,
+      reviews: 15,
+      category: null,
+    },
+    mapsQuery: "Wazwan e Karvan Old Chanapora Srinagar",
+    links: [],
+    menuSource: null,
+    schemaType: "Restaurant",
+    containedIn: null,
+    facts: [
+      {
+        label: "Wazwan offered",
+        text: "The restaurant says it cooks Wazwan for weddings, marriages, parties and special occasions, and has now opened its first restaurant. It names eleven dishes: rogan josh, rista, gushtaba, tabak maaz, aab gosht, daniwal korma, marchwangan korma, seekh kebab, methi maaz, yakhni and waza kokur [[wek_owner]].",
+      },
+      {
+        label: "Prices",
+        text: "From ₹250 to ₹12,000, as the restaurant gives them; it did not say what each figure buys [[wek_owner]].",
+      },
+      {
+        label: "Setting",
+        text: "Its photographs, taken in May 2026, show a shopfront with a lit signboard reading Wazwan e Karwaan and copper degs on the steps, and a dining room of marble-topped tables with tufted leather chairs and banquettes [[wek_owner]].",
+      },
+      {
+        label: "History",
+        text: "A family-run Wazwan business in its third generation, by its own account, which now has its first restaurant outlet in Srinagar. Its line: Three Generations, One Taste [[wek_owner]].",
+      },
+      {
+        label: "Contact",
+        text: "Run by its owner, Tafazul [[wek_owner]].",
+      },
+      {
+        label: "Google listing",
+        text: "Seen as Wazwan e Karvan, opposite Florence Hospital, with 4.7 from 15 reviews [[g]].",
+      },
+      {
+        label: "Notes and caveats",
+        text: "Everything here except the Google figures comes from the restaurant itself, in its listing e-mail to Wazwan Way of 3 Dec 2026; Wazwan Way has not visited or phoned it. Its sign spells the name Wazwan e Karwaan. Wazwan Way shows it third in the directory, marked Featured.",
+      },
+    ],
+    topics: [],
+    dbId: null,
+    title: "Wazwan e Karvan, Old Chanapora, Srinagar",
+    description: "Wazwan e Karvan, Old Chanapora, Srinagar: the first restaurant of a family Wazwan business, with its dishes, prices, phone and hours as it gives them.",
   },
   {
     slug: "mughal-darbar-ground-floor",
@@ -2699,13 +2786,6 @@ export const OTHER_PLACES = [
 
 /** Small Google Maps listings with Wazwan in the name, seen on 10 Nov 2026 and not checked further. */
 export const GOOGLE_LISTINGS = [
-  {
-    name: "Wazwan e Karvan",
-    where: "Opposite Florence Hospital",
-    rating: 4.7,
-    reviews: 15,
-    perPerson: null,
-  },
   {
     name: "Wazwaan Feast",
     where: "Not stated",

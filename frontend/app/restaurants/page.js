@@ -422,7 +422,8 @@ export default function RestaurantsPage() {
                 carries its date. Harissa and other dishes outside Wazwan are not counted as Wazwan.
               </li>
               <li>
-                <b>No ranking.</b> Places are grouped by street and by the kind of evidence, not placed in order, and no place paid to be here.
+                <b>No ranking.</b> Places are grouped by street and by the kind of evidence, not placed in order. The one exception is marked
+                Featured: Wazwan Way chose to show it third, and its own area is printed on it.
               </li>
               <li>
                 <b>Photographs.</b> Only photographs under an open licence, or sent with permission, are shown, each with its date and credit. A

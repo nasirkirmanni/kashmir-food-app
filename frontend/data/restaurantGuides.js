@@ -9,7 +9,7 @@ export const restaurantGuides = [
     readTime: "7 min read",
     author: "WazwanWay Team",
     date: "June 19, 2026",
-    updated: "November 17, 2026",
+    updated: "December 4, 2026",
     content: `
 # Where to Eat Kashmiri Food in Srinagar: Wazwan, Bakeries, Tea and Street Food
 
@@ -31,7 +31,7 @@ These three were the only restaurants named on all five Srinagar restaurant list
 
 **Also named on published lists.** Outlook Traveller's 2022 Wazwan guide calls **[Kareema](/restaurants/kareema)** "popular for its authentic Wazwan thali at reasonable prices". TravelTriangle's Srinagar list (updated December 2024) includes **[Stream](/restaurants/stream-restaurant)**, on Boulevard Road at Dalgate, for Indian, Chinese and Kashmiri food at about ₹800 for two; it doesn't single out Wazwan there. Each appears on some of the published lists we checked, not all five.
 
-**Every Wazwan restaurant we found.** Our [Srinagar Wazwan directory](/restaurants) goes wider than this guide: 29 places with evidence that they serve Wazwan, from the restaurants' own menus, the press, Google listings and delivery apps, each with its address, phone, dishes and dated prices.
+**Every Wazwan restaurant we found.** Our [Srinagar Wazwan directory](/restaurants) goes wider than this guide: 30 places with evidence that they serve Wazwan, from the restaurants' own menus and messages, the press, Google listings and delivery apps, each with its address, phone, dishes and dated prices.
 
 **Courses, and ordering for two.** A full wedding feast "can have as many as 36 courses" (Outlook Traveller, 2022), and no restaurant serves that: restaurants sell Wazwan as a set thali or platter — Outlook Traveller's word for Kareema's is "Wazwan thali" — or as single dishes. The trami itself is a four-person format, and one gushtaba is shared by the four at it (Sahapedia). The meal-for-two prices above are from January 2024, the trami price from November 2026; the [Wazwan cost guide](/kashmiri-food/wazwan/guide/cost-guide) has the rest. [Restaurant vs wedding vs home](/kashmiri-food/wazwan/guide/restaurant-vs-wedding-vs-home) explains what else changes, and [how many calories a feast carries](/kashmiri-food/wazwan/guide/wazwan-calories) is its own guide.
 

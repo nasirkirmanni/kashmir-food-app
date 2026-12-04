@@ -87,11 +87,55 @@ const MUGHAL_DARBAR_TRAMI = {
   },
 };
 
+// Sent by the restaurant with its listing e-mail of 3 Dec 2026, for its listing here. The camera dates
+// them 12 May 2026. Our copies are resized and have no metadata; the shopfront is cropped at the top.
+const KARVAN_CREDIT = {
+  author: "Wazwan e Karvan",
+  permission: "Sent by the restaurant for its listing, 3 Dec 2026",
+  changes: "resized",
+};
+
+const KARVAN_SHOPFRONT = {
+  src: "/images/places/wazwan-e-karvan-shopfront-2026.webp",
+  width: 1600,
+  height: 1080,
+  alt: "A restaurant front with a lit signboard reading WAZWAN e Karwaan, glass doors open onto a dining room with hanging lamps, dark stone steps and copper degs on a stand in front",
+  caption: "Wazwan e Karvan's shopfront in Old Chanapora, May 2026. Photograph from the restaurant.",
+  shows: "place",
+  taken: "2026-05-12",
+  // Where a frame cut to another shape should hold: the signboard, at the top.
+  focus: "50% 0%",
+  credit: { ...KARVAN_CREDIT, changes: "resized and cropped at the top" },
+};
+
+const KARVAN_DINING_ROOM = {
+  src: "/images/places/wazwan-e-karvan-dining-room-2026.webp",
+  width: 900,
+  height: 1600,
+  alt: "A long dining room with white marble-topped tables, brown tufted leather chairs and amber glass lamps hanging from a panelled ceiling",
+  caption: "The dining room at Wazwan e Karvan, May 2026. Photograph from the restaurant.",
+  shows: "place",
+  taken: "2026-05-12",
+  credit: KARVAN_CREDIT,
+};
+
+const KARVAN_LONG_TABLE = {
+  src: "/images/places/wazwan-e-karvan-long-table-2026.webp",
+  width: 1200,
+  height: 1600,
+  alt: "A long marble-topped table beside a tufted leather banquette, with more tables and chairs running back towards the glass front of the restaurant",
+  caption: "A long table and banquette at Wazwan e Karvan, May 2026. Photograph from the restaurant.",
+  shows: "place",
+  taken: "2026-05-12",
+  credit: KARVAN_CREDIT,
+};
+
 export const RESTAURANT_PHOTOS = {
   ahdoos: [AHDOOS_STREET],
   "mughal-darbar": [MUGHAL_DARBAR_BUILDING, MUGHAL_DARBAR_TRAMI],
   "mughal-darbar-upstairs": [MUGHAL_DARBAR_BUILDING],
   "mughal-darbar-ground-floor": [MUGHAL_DARBAR_BUILDING],
+  "wazwan-e-karvan": [KARVAN_SHOPFRONT, KARVAN_DINING_ROOM, KARVAN_LONG_TABLE],
 };
 
 /** The photographs for a profile, or for the Mughal Darbar comparison page. */

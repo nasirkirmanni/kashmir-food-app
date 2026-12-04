@@ -33,7 +33,16 @@ export default function Photograph({ photo, sizes = "100vw", priority = false, c
   return (
     <figure className={[styles.plate, className].filter(Boolean).join(" ")} data-plate="">
       <div className={[styles.plateFrame, frameClassName].filter(Boolean).join(" ")}>
-        <Image src={photo.src} alt={photo.alt} width={photo.width} height={photo.height} sizes={sizes} priority={priority} quality={80} />
+        <Image
+          src={photo.src}
+          alt={photo.alt}
+          width={photo.width}
+          height={photo.height}
+          sizes={sizes}
+          priority={priority}
+          quality={80}
+          style={photo.focus ? { objectPosition: photo.focus } : undefined}
+        />
       </div>
       <figcaption className={styles.plateCaption}>
         {photo.caption} <PhotoCredit credit={photo.credit} />
