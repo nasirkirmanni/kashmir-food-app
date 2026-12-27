@@ -2,6 +2,7 @@
 # Encodes the homepage's opening film for scroll scrubbing.
 #
 #   sh scripts/encode-hero-scrub.sh            (run from frontend/, needs ffmpeg with libx264)
+#   sh scripts/encode-hero-scrub.sh --stills   (only the two pictures)
 #
 # The film is never played. components/hero/ScrollVideoHero.js seeks it to the frame that matches the
 # scroll position, so what matters is how fast one arbitrary frame can be fetched and decoded:
@@ -18,15 +19,20 @@
 #               reordered frames and an edit list for browsers to interpret.
 #   ref=4       Keeps the stream at level 3.1, which every hardware decoder takes.
 #   crf 30      About 1.5 Mbit/s. The film runs under dark gradients and mostly in motion.
-#   zones       The first two seconds are only ever seen through the hero's dark landing veil (82% black
+#   zones       The first two seconds are only ever seen through the hero's dark landing veil (62% black
 #               at the top of the page, clear by 3.2 s), so they get fewer bits; the last two seconds
-#               are the look the scroll comes to rest on (and the still shown to visitors who ask for
-#               reduced motion), so they get more. Keep in step with dimOpacity in ScrollVideoHero.js.
+#               are the look the scroll comes to rest on, so they get more. Keep in step with
+#               LANDING_DIM and dimOpacity in ScrollVideoHero.js. (Encoded when the veil was 82%; at
+#               62% these frames still hold up beside the master.)
 #   no audio    The element is muted and never plays.
 #   faststart   The index sits at the front of the file, so the first bytes are enough to begin.
 #
-# The page loads the result under a name with a version in it and tells browsers to keep it for a
-# year (next.config.js). Changing the film therefore means a new name: raise the version here, in
+# It also takes two stills from the master, the frames the page shows as pictures: frame 0, the lid on,
+# in the page from its first paint until the film is in (seen under the veil, hence the lower quality),
+# and frame 220, the lid off, for visitors who ask for reduced motion and for when the film fails.
+#
+# The page loads the results under names with a version in them and tells browsers to keep them for a
+# year (next.config.js). Changing one therefore means a new name: raise the version here, in
 # ScrollVideoHero.js and in next.config.js together.
 set -eu
 
@@ -34,6 +40,16 @@ set -eu
 # does not serve it: no page loads it, and it is eight times the size of the film made from it.
 MASTER="media-masters/hero.mp4"            # 1280x720, 24 frames a second, 240 frames
 OUT="public/redesign/hero-scrub-v2.mp4"
+STILL_CLOSED="public/redesign/hero-still-closed-v1.webp"
+STILL_OPEN="public/redesign/hero-still-open-v1.webp"
+
+still() { # frame, quality, file
+  ffmpeg -hide_banner -loglevel error -i "$MASTER" -vf "select=eq(n\\,$1)" -frames:v 1 -f image2pipe -c:v png - |
+    node -e 'require("sharp")(require("fs").readFileSync(0)).webp({ quality: +process.argv[1], effort: 6 }).toFile(process.argv[2]).then((i) => console.log(process.argv[2], i.width + "x" + i.height, i.size, "bytes"))' "$2" "$3"
+}
+still 0 30 "$STILL_CLOSED"
+still 220 50 "$STILL_OPEN"
+[ "${1:-}" = "--stills" ] && exit 0 # just the pictures
 
 ffmpeg -hide_banner -loglevel error -y -i "$MASTER" \
   -map 0:v:0 -an -map_metadata -1 \

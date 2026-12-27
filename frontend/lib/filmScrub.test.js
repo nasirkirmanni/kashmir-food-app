@@ -220,8 +220,8 @@ describe("the hero and the hook", () => {
   const hook = read("hooks/useScrollScrubVideo.js");
 
   it("starts loading the whole film without waiting for a scroll", () => {
-    expect(hero).toContain('preload={wholeFilm ? "auto" : "metadata"}');
-    expect(hero).toMatch(/const wholeFilm = scrub && !waitForVisitor;/);
+    expect(hero).toMatch(/if \(!wantsFilm \|\| !v \|\| v\.getAttribute\("src"\)\) return;\s*v\.preload = "auto";\s*v\.src = VIDEO_SRC;/);
+    expect(hero).toMatch(/const wantsFilm = scrub && !waitForVisitor;/);
     expect(hero).toMatch(/const waitForVisitor = scrub && saveData && !engaged;/);
   });
 
@@ -230,4 +230,75 @@ describe("the hero and the hook", () => {
     expect(hook).toContain("video.currentTime = frameTime(frame, fps);");
     expect(hook.match(/video\.currentTime = /g)).toHaveLength(1);
   });
+});
+
+// On a first visit the page's scripts arrive seconds after its picture. In December 2026 the hero was
+// one screen tall until they ran and three after, so anyone who scrolled in between was carried past
+// the film and never saw it. What the server sends has to stand on its own.
+describe("the hero before the page's scripts have run", () => {
+  const hero = read("components/hero/ScrollVideoHero.js");
+  const markup = hero.slice(hero.indexOf("<section"));
+  const constant = (name) => hero.match(new RegExp(`const ${name} = "([^"]+)"`))[1];
+
+  it("has its full scroll length from the stylesheet, never from state", () => {
+    const section = markup.slice(0, markup.indexOf("<div"));
+    expect(section).toContain("motion-safe:md:h-[300vh]");
+    expect(section).toContain("h-screen");
+    expect(section).not.toMatch(/style=/);
+  });
+
+  it("holds its stage on the screen without the hook", () => {
+    const stage = markup.slice(markup.indexOf("ref={stageRef}"));
+    expect(stage.slice(0, stage.indexOf(">"))).toMatch(/className="sticky [^"]*top-0/);
+  });
+
+  it("shows a frame of the film as a picture, on the screens that have a film and no others", () => {
+    const picture = markup.slice(markup.indexOf("<picture>"), markup.indexOf("</picture>"));
+    const sources = [...picture.matchAll(/<source media="([^"]+)" srcSet=\{(\w+)\}/g)].map(([, media, still]) => [media, still]);
+    expect(sources).toEqual([
+      ["(min-width: 768px) and (prefers-reduced-motion: reduce)", "STILL_OPEN"],
+      ["(min-width: 768px)", "STILL_CLOSED"],
+    ]);
+    // What a phone is left with is not a request.
+    expect(picture).toContain("<img src={NO_PICTURE}");
+    expect(constant("NO_PICTURE")).toMatch(/^data:image\/gif;base64,/);
+  });
+
+  it("names the film in no attribute a phone would act on", () => {
+    const video = markup.slice(markup.indexOf("<video"), markup.indexOf("/>", markup.indexOf("<video")));
+    expect(video).toContain('preload="none"');
+    expect(video).not.toMatch(/\bsrc=|\bposter=/);
+  });
+
+  it("asks for the film from the HTML: only on wide screens, with motion, without data saving", () => {
+    const script = hero.match(/const START_FILM = `([^`]+)`/)[1].replace("${VIDEO_SRC}", constant("VIDEO_SRC"));
+    const run = ({ wide = true, reduced = false, saveData }) => {
+      const video = {};
+      const matchMedia = (query) => {
+        expect(query).toBe("(min-width: 768px) and (prefers-reduced-motion: no-preference)");
+        return { matches: wide && !reduced };
+      };
+      const navigator = saveData === undefined ? {} : { connection: { saveData } };
+      new Function("document", "matchMedia", "navigator", script)({ currentScript: { previousElementSibling: video } }, matchMedia, navigator);
+      return video;
+    };
+    expect(run({})).toEqual({ preload: "auto", src: constant("VIDEO_SRC") });
+    expect(run({ saveData: false })).toEqual({ preload: "auto", src: constant("VIDEO_SRC") });
+    expect(run({ saveData: true })).toEqual({});
+    expect(run({ wide: false })).toEqual({});
+    expect(run({ reduced: true })).toEqual({});
+    // It finds the video as the element just before it.
+    expect(markup).toMatch(/<video[^]*?\/>\s*<script dangerouslySetInnerHTML=\{\{ __html: START_FILM \}\} \/>/);
+  });
+
+  for (const name of ["STILL_CLOSED", "STILL_OPEN"]) {
+    it(`keeps ${name} small, made by the encode script, and cached for a year`, async () => {
+      const src = constant(name);
+      expect(src).toMatch(/^\/redesign\/[a-z-]+-v\d+\.webp$/);
+      expect(read("scripts/encode-hero-scrub.sh")).toContain(`${name}="public${src}"`);
+      expect(statSync(join(FRONTEND, "public", src)).size).toBeLessThan(130 * 1024);
+      const rule = (await require("../next.config.js").headers()).find((entry) => entry.source === src);
+      expect(rule?.headers).toContainEqual({ key: "Cache-Control", value: "public, max-age=31536000, immutable" });
+    });
+  }
 });
