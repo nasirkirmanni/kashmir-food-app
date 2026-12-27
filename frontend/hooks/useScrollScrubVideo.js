@@ -25,7 +25,8 @@ const EDGE_SILENT_MS = 2000;
  *   • after   → absolute at the bottom of the wrapper (released, scrolls away)
  * The style is written only on state *transitions*, so between transitions the
  * browser holds the pin with zero per-frame JS — no jitter, and it can't be
- * "pushed" by a dropped animation frame the way a transform-pin can. (This
+ * "pushed" by a dropped animation frame the way a transform-pin can. Until this
+ * hook runs, the stage's own `position: sticky` holds it. (This
  * relies on no filter/transform ancestor; template.js clears its lingering
  * `blur(0px)` filter so viewport-fixed works. `overflow-x:hidden` on html/body
  * only breaks `sticky`, not `fixed`.)
@@ -51,7 +52,7 @@ const EDGE_SILENT_MS = 2000;
  * @param {import('framer-motion').MotionValue<number>} opts.progress  0..1 output.
  * @param {number}   opts.duration        Video duration (seconds).
  * @param {number}   opts.fps             Frames per second of the video file.
- * @param {boolean}  opts.pin             When false, no pinning/scrubbing (reduced-motion / static).
+ * @param {boolean}  opts.pin             When false, no pinning/scrubbing, and progress stays 0 (reduced-motion / static).
  * @param {number}  [opts.smoothingMs]    Weight of the scrub: time to cover ~63% of the way to the scroll position.
  */
 export default function useScrollScrubVideo({
@@ -67,7 +68,7 @@ export default function useScrollScrubVideo({
   const pinRef = useRef(pin);
   useEffect(() => {
     pinRef.current = pin;
-    // When pinning is disabled (reduced motion / static), restore flow layout.
+    // When pinning is disabled (reduced motion / static), go back to the stylesheet's layout.
     const stage = stageRef.current;
     if (!pin && stage) {
       stage.style.position = "";
@@ -93,8 +94,8 @@ export default function useScrollScrubVideo({
     let edgeHasMoved = false; // whether the browser has ever reported the edge further on
     let edgeStillMs = 0; // how long the scroll has waited on an edge that is not moving
     let followEdge = true; // false once waiting on the edge has timed out (see EDGE_STALLED_MS)
-    // Whatever else moved the film (a new element after a resize, the still shown for reduced
-    // motion) leaves these notes stale; start again from where the film really is.
+    // Whatever else moved the film (another element, a spell with reduced motion on) leaves these
+    // notes stale; start again from where the film really is.
     const forget = () => {
       eased = null;
       askedFrame = -1;
@@ -194,7 +195,7 @@ export default function useScrollScrubVideo({
       const rect = wrapper.getBoundingClientRect();
       const vh = window.innerHeight;
       const denom = rect.height - vh;
-      const p = denom > 0 ? clamp01(-rect.top / denom) : 0;
+      const p = pinRef.current && denom > 0 ? clamp01(-rect.top / denom) : 0;
       progress.set(p);
       applyPinState(rect);
 
@@ -209,7 +210,7 @@ export default function useScrollScrubVideo({
     const settle = () => {
       const rect = wrapper.getBoundingClientRect();
       const denom = rect.height - window.innerHeight;
-      progress.set(denom > 0 ? clamp01(-rect.top / denom) : 0);
+      progress.set(pinRef.current && denom > 0 ? clamp01(-rect.top / denom) : 0);
       applyPinState(rect);
     };
     const start = () => {

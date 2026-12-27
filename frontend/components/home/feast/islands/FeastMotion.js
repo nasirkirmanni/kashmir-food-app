@@ -8,7 +8,7 @@ import { useEffect } from "react";
  *   is already on screen when it runs stays as it is.
  * - In-page links (the contents strip, the line's anchors) scroll to their section and move focus to it,
  *   without adding a fragment entry to the history.
- * - A page opened at "/#section" is held on that section while the video hero above it grows.
+ * - A page opened at "/#section" is held on that section while the page above it settles.
  */
 export default function FeastMotion({ rootId }) {
   useEffect(() => {
@@ -34,9 +34,9 @@ export default function FeastMotion({ rootId }) {
     };
     root.addEventListener("click", onClick);
 
-    // "/#journal" is scrolled to before the video hero grows from 100vh to 300vh, which leaves the section two
-    // screens down: follow it until the page settles or the reader acts. Not on reload or back/forward, where
-    // the browser restores the reader's own position.
+    // "/#journal" is scrolled to before fonts and pictures have settled the page above it, which can leave
+    // the section off its mark: follow it until then or until the reader acts. Not on reload or back/forward,
+    // where the browser restores the reader's own position.
     let stopFollow = () => {};
     const navType = performance.getEntriesByType?.("navigation")?.[0]?.type;
     const landing = window.location.hash.length > 1 ? document.getElementById(window.location.hash.slice(1)) : null;

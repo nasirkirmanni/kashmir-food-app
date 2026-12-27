@@ -20,7 +20,7 @@ export default function ContentsStrip({ anchors, label }) {
       const nav = navRef.current;
       if (!root || !nav) return null;
       let frame = 0;
-      // Measured on every scroll frame, never cached: the hero grows from 100vh to 300vh after hydration.
+      // Measured on every scroll frame, never cached: the page above can still change height.
       const measure = () => {
         frame = 0;
         const box = nav.getBoundingClientRect();
